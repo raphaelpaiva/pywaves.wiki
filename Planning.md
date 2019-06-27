@@ -37,7 +37,10 @@ Creates wave **samples** from the signals described by the **Generator** module.
 ## Mixer
 **Input**: Multiple samples
 
-**Output**: A single sample that is the combination of the input samples
+**Output**: The **master** sample, that is, a single sample that is the sum of the input samples
 
 ## Processor
+
+**Input**: a single signal sample
+**Output**: a signal sample, modified by the user-defined signal processing chain.
 ## Master
