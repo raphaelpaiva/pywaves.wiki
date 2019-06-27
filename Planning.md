@@ -42,5 +42,6 @@ Creates wave **samples** from the signals described by the **Generator** module.
 ## Processor
 
 **Input**: a single signal sample
+
 **Output**: a signal sample, modified by the user-defined signal processing chain.
 ## Master
